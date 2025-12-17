@@ -1,0 +1,246 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(to bottom, #000000, #1b1a1a);
+    color: white;
+    font-family: Arial;
+}
+
+p {
+    text-align: center;
+    margin-top: 0;
+}
+
+.content-page{
+    margin-top : 300px ;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    transition: font-size 0.19s;
+}
+.content-page:hover{
+    font-size: 1.3rem;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    background: rgba(0, 0, 0, 0.6); 
+    backdrop-filter: blur(12px);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+    z-index: 1000;
+}
+
+.buttons-navbar{
+    display: flex;
+    color: white;
+    border-radius: 20px;
+    gap: 9px;
+}
+
+.buttons-navbar button {
+    margin-left: 30px;
+    background:  #0389dc;
+    border: none;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 500;
+    font-family: Arial;
+    padding: 8px 14px;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.buttons-navbar button:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.buttons-navbar button.active {
+    opacity: 0.15;
+}
+
+.logo {
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.search-section {
+    margin-top: 80px;              
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.search-section input {
+    width: 350px;
+    padding: 12px 16px;
+    border-radius: 24px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.search-section input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.search-section input:focus {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.search-section button {
+    padding: 12px 20px;
+    border-radius: 24px;
+    border: none;
+
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    background: white;
+    color: black;
+
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.search-section button:hover {
+    background: #e5e5e5;
+    transform: scale(1.05);
+}
+
+.about-section {
+    margin-top: 60px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+
+    text-align: center;
+    color: white;
+
+    background: rgba(255, 255, 255, 0.06);
+    padding: 24px;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about-section h2 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    margin-bottom: 12px;
+}
+
+
+.about-section p {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+.scale{
+    margin-top: 150px;
+}
+
+.footer {
+    background-color: #111;
+    color: #fff;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+.footer-box h3 {
+    margin-bottom: 10px;
+    color: #0389dc;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin-bottom: 8px;
+}
+
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #0389dc;
+}
+
+.social-links a {
+    margin-right: 15px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    padding: 10px 14px;
+    font-size: 20px;
+    padding-left: 16.5px;
+    padding-right: 16.5px;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: opacity 0.15s ;
+    font-weight: 1000;
+}
+
+#backToTop:hover {
+    opacity: 0.4;
+}
+
+#weatherResult {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+}

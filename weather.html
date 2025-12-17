@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            Weather
+        </div>
+        <div class="buttons-navbar">
+            <button onclick="goHome()">
+                Home
+            </button>
+            <button onclick="goSearch()">
+                Search
+            </button>
+            <button onclick="goSearch()">
+                Weather Details
+            </button>
+            <button onclick="goAbout()">
+                About
+            </button>
+        </div>
+    </nav>
+
+    <div class="content-page">
+        <p style="font-size: 30px;margin-bottom: 7px;">
+            The sky has something to say - 
+            <span style="font-style: italic;font-family: Cambria;font-size: larger;">
+                Welcome!!!
+            </span>
+        </p>
+        <p style="margin-top: 0;padding-top: 0;">
+            Step in-see what the clouds have planned...
+        </p>
+    </div>
+
+    <div class="search-section">
+        <input type="text" id="cityInput" placeholder="Enter a city name (e.g., London, Mumbai)" />
+        <button onclick="getWeather()"> Search </button>
+    </div>
+
+    <div id="weatherResult"></div>
+
+    <section class="about-section" id="about">
+        <h2>
+           &#127782; About &#127752;
+        </h2>
+        <p>
+            This weather dashboard brings you real-time updates, accurate forecasts,
+            and a clean experience about everyday's weather.
+            Just search a city and let the sky do the talking.
+        </p>
+    </section>
+ 
+    <hr class="scale">
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li>
+                        <a href="#" target="_blank">Terms & Conditions</a>
+                    </li>
+                    <li>
+                        <a href="#" target="_blank">Privacy Policy</a>
+                    </li>
+                    <li>
+                        <a href="#" target="_blank">Copyright Info</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>
+                    Follow Me
+                </h3>
+                <div class="social-links">
+                    <a href="https://github.com/Ishaan126525" target="_blank">GitHub</a>
+                    <a href="https://www.linkedin.com/in/ishaan-parida-873a06276/" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2025 Weather App. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <button id="backToTop" onclick="scrollToTop()">
+        &uarr;
+    </button>
+
+    <script src="weather.js" defer></script>
+    
+</body>
+
+</html>
